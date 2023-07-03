@@ -1,0 +1,37 @@
+Welcome to the Cardiac-Monitor wiki!
+# Team Members
+<table>
+ <tr> 
+   <td><img src = https://avatars.githubusercontent.com/u/63269814?s=400&u=ff1de476fc8e09e9a22456403f4f7e6a60d37b2d&v=4 height="400px" width="400px"/></td>
+<td><img src = https://avatars.githubusercontent.com/u/128525580?v=4 height="400px" width="400px"/></td>
+ </tr>
+ <tr>
+   <td>Borhan Ul Arif</td>
+   <td>Zobayer Abedin</td>
+</tr>
+<tr>
+   <td>Roll: 1907032</td>
+   <td>Roll: 1907045</td>
+</tr>
+<tr>
+   <td>Github Profile: <a href="https://github.com/1907032Arif">Borhan</a></td>
+   <td>Github Profile: <a href="https://github.com/ZobayerAbedin">Zobayer</a></td>
+</tr>
+</table>
+
+# Important Links
+* <a href="">UML Diagram</a>
+* <a href="">Task distributions</a>
+* <a href="">JavaDoc</a>
+* <a href="">Mockup</a>
+
+
+# Final Project Video
+* <a href = "">Final 'CardiacRecorder' app demo</a>
+
+# Testing Video (UI,Intent,Continuous Integration Testing)
+* <a href = "">UI Testing Video</a>
+* <a href = "">Unit and Continuous Integration Testing Video</a>
+
+
+
