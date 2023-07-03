@@ -20,7 +20,7 @@ Welcome to the Cardiac-Monitor wiki!
 </table>
 
 # Important Links
-* <a href="">UML Diagram</a>
+* <a href="https://github.com/1907032Arif/gitone/blob/main/uml%20class%20diagram.png">UML Diagram</a>
 * <a href="">Task distributions</a>
 * <a href="">JavaDoc</a>
 * <a href="">Mockup</a>
