@@ -27,11 +27,11 @@ Welcome to the Cardiac-Monitor wiki!
 
 
 # Final Project Video
-* <a href = "">Final 'CardiacRecorder' app demo</a>
+* <a href = "https://drive.google.com/file/d/1xHCwnPhy8Epn6oNHWAy7cCho4fuuJ4dl/view?usp=sharing">Final 'CardiacRecorder' app demo</a>
 
 # Testing Video (UI,Intent,Continuous Integration Testing)
-* <a href = "">UI Testing Video</a>
-* <a href = "">Unit and Continuous Integration Testing Video</a>
+* <a href = "https://drive.google.com/file/d/1rUAK0fJy8nIfjnPQQAvrj8CiECGiQPpF/view?usp=sharing">UI Testing Video</a>
+* <a href = "https://drive.google.com/file/d/1cQ0uWm3E3kFDJsGURGxYmwyFSTAXSGRO/view?usp=sharing">Unit and Continuous Integration Testing Video</a>
 
 
 
