@@ -21,7 +21,7 @@ Welcome to the Cardiac-Monitor wiki!
 
 # Important Links
 * <a href="https://github.com/1907032Arif/gitone/blob/main/uml%20class%20diagram.png">UML Diagram</a>
-* <a href="https://github.com/ZobayerAbedin/Cardiac-Monitor/wiki/Task-Distribution">Task distributions</a>
+* <a href="https://github.com/users/ZobayerAbedin/projects/1/views/1">Task distributions</a>
 * <a href="https://1907032arif.github.io/javadoc/com/example/cardiac_monitor/package-summary.html">JavaDoc</a>
 * <a href="https://www.figma.com/file/Nlo5jtdEtqp7LFZJ5h7lDt/Untitled?type=design&node-id=0-1&mode=design">Mockup</a>
 
