@@ -31,7 +31,7 @@ Welcome to the Cardiac-Monitor wiki!
 
 # Testing Video (UI and Intent Testing)
 * <a href = "https://drive.google.com/file/d/1rUAK0fJy8nIfjnPQQAvrj8CiECGiQPpF/view?usp=sharing">UI Testing Video</a>
-* <a href = "https://drive.google.com/file/d/1cQ0uWm3E3kFDJsGURGxYmwyFSTAXSGRO/view?usp=sharing">UnitTesting Video</a>
+* <a href = "https://drive.google.com/file/d/1cQ0uWm3E3kFDJsGURGxYmwyFSTAXSGRO/view?usp=sharing">Unit Testing Video</a>
 
 
 
