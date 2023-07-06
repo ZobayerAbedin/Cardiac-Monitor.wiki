@@ -1,6 +1,5 @@
 # Borhan
 * Working with Splash, Home, and Record Activity both .java and .xml files.
-* Contribution to UI design.
 * Working with SQLite Database.
 * Contribution in UML Diagram.
 * Unit Testing.
