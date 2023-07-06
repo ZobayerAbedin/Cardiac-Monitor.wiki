@@ -15,3 +15,4 @@
 * Working with FireBase and user authentication.
 * Creating ReadMe File
 * Creating Unit, UI testing Testing Video
+* Contribution to Creating the Wiki page.
