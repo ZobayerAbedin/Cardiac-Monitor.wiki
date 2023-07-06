@@ -21,7 +21,7 @@ Welcome to the Cardiac-Monitor wiki!
 
 # Important Links
 * <a href="https://github.com/1907032Arif/gitone/blob/main/uml%20class%20diagram.png">UML Diagram</a>
-* <a href="">Task distributions</a>
+* <a href="https://github.com/ZobayerAbedin/Cardiac-Monitor/wiki/Task-Distribution">Task distributions</a>
 * <a href="https://1907032arif.github.io/javadoc/com/example/cardiac_monitor/package-summary.html">JavaDoc</a>
 * <a href="https://www.figma.com/file/Nlo5jtdEtqp7LFZJ5h7lDt/Untitled?type=design&node-id=0-1&mode=design">Mockup</a>
 
@@ -29,7 +29,7 @@ Welcome to the Cardiac-Monitor wiki!
 # Final Project Video
 * <a href = "https://drive.google.com/file/d/1xHCwnPhy8Epn6oNHWAy7cCho4fuuJ4dl/view?usp=sharing">Final 'CardiacRecorder' app demo</a>
 
-# Testing Video (UI,Intent,Continuous Integration Testing)
+# Testing Video (UI and Intent Testing)
 * <a href = "https://drive.google.com/file/d/1rUAK0fJy8nIfjnPQQAvrj8CiECGiQPpF/view?usp=sharing">UI Testing Video</a>
 * <a href = "https://drive.google.com/file/d/1cQ0uWm3E3kFDJsGURGxYmwyFSTAXSGRO/view?usp=sharing">Unit and Continuous Integration Testing Video</a>
 
